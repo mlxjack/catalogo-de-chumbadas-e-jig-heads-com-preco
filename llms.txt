@@ -1,0 +1,159 @@
+# Chumbada Oficial — Catálogo de Chumbadas & Jig Heads
+
+> Chumbadas em diversos formatos, pesos e cores, e jig heads. Catálogo online da Chumbada Oficial, fabricante brasileira de equipamento de pesca. Venda direta da fábrica só para lojistas (atacado, com CNPJ).
+
+Esta é a versão **com preços**: os valores mostrados são de atacado, para lojistas, e podem mudar. O preço que vale é o da loja B2B no momento do pedido.
+
+Todos os catálogos da Chumbada: https://catalogosdeprecos.chumbada.com.br/ (resumo para IA: https://catalogosdeprecos.chumbada.com.br/llms.txt)
+
+## Produtos (125)
+
+O catálogo é uma aplicação em JavaScript; os links abaixo abrem cada produto direto. Cores, SKUs e variações de cada produto estão em https://catalogosdeprecos.chumbada.com.br/search-index.json (campo `k`).
+
+- [Anzol Jig Head 60° Esférica Anzóis Maiores (3/0 - 5/0)](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-jig-head-esferica-60-natural-anzois-maiores): R$ 1,93 – R$ 6,86
+- [Anzol Jig Head 60° Facetada Anzóis Maiores (3/0 - 5/0)](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-jig-head-facetada-60-natural-anzois-maiores): R$ 2,20 – R$ 4,37
+- [Anzol Jig Head 90° Esférica Anzóis Maiores (1/0 - 6/0)](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-jig-head-esferica-natural-anzois-maiores): R$ 1,93 – R$ 7,55
+- [Anzol Jig Head 90° Esférica Anzóis Menores (6# - 1#)](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-jig-head-esferica-natural-anzois-menores): R$ 1,42 – R$ 3,49
+- [Anzol Jig Head 90° Facetada Anzóis Maiores (1/0 - 6/0)](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-jig-head-facetada-natural-anzois-maiores): R$ 2,20 – R$ 5,06
+- [Anzol Jig Head 90° Facetada Anzóis Menores (6# - 1#)](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-jig-head-facetada-natural-anzois-menores): R$ 1,83 – R$ 4,00
+- [Anzol Jig Head Offset 60° com Mola Sapatinho](https://precodaschumbadas.chumbada.com.br/#/produto/jig-head-offset-60°-com-mola-sapatinho-natural): R$ 2,66 – R$ 3,17
+- [Anzol Jig Head Offset Articulada Café EWG](https://precodaschumbadas.chumbada.com.br/#/produto/jig-head-offset-articulado-cafe-ewg-natural): R$ 2,15 – R$ 5,32
+- [Anzol Jig Head Offset Articulada Football](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-jig-head-offset-articulada-football-natural): R$ 2,87 – R$ 5,84
+- [Anzol Jig Head Offset Articulado Bullet EWG](https://precodaschumbadas.chumbada.com.br/#/produto/jig-head-offset-articulado-bullet-ewg-natural): R$ 2,15 – R$ 5,32
+- [Anzol Jig Head Offset Articulado Esférico EWG](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-jig-head-offset-articulado-esferico-ewg-natural): R$ 2,15 – R$ 5,32
+- [Anzol Jig Head Offset Bananinha](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-jig-head-offset-bananinha-natural): R$ 1,96 – R$ 4,87
+- [Anzol Jig Head Offset Esférico EWG Maior](https://precodaschumbadas.chumbada.com.br/#/produto/jig-head-offset-esferico-ewg-natural-maior): R$ 1,70 – R$ 4,87
+- [Anzol Jig Head Offset Esférico EWG Menor](https://precodaschumbadas.chumbada.com.br/#/produto/jig-head-offset-esferico-ewg-natural-menor): R$ 1,70 – R$ 3,62
+- [Anzol Jig Head Offset EWG Lastreado](https://precodaschumbadas.chumbada.com.br/#/produto/anzol-offset-ewg-lastreado): R$ 1,93 – R$ 2,89
+- [Chumbada Aero](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-aero-natural): R$ 5,98 – R$ 14,46
+- [Chumbada Aquazoom](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-aquazoom-natural): R$ 2,04 – R$ 14,46
+- [Chumbada Bank](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-bank-natural): R$ 0,32 – R$ 7,70
+- [Chumbada Barata](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-barata-natural): R$ 1,53 – R$ 6,96
+- [Chumbada Beach Bomber](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-beach-bomber-natural): R$ 4,76 – R$ 14,46
+- [Chumbada Belga](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-belga-natural): R$ 3,93 – R$ 14,46
+- [Chumbada Belga Speedy](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-belga-speedy-natural): R$ 2,04 – R$ 14,46
+- [Chumbada Beluga](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-beluga-natural): R$ 5,98 – R$ 14,46
+- [Chumbada Bico de Pato](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-bico-de-pato-natural): R$ 3,93 – R$ 14,46
+- [Chumbada Bico de Pato Redondo](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-bico-de-pato-redondo): R$ 2,69 – R$ 14,46
+- [Chumbada Bola](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-bola-natural): R$ 2,04 – R$ 18,16
+- [Chumbada Bola Furada](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-bola-furada-natural): R$ 0,59 – R$ 11,19
+- [Chumbada Bola Guiada](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-bola-guiada-natural): R$ 4,76 – R$ 14,46
+- [Chumbada Brinco](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-brinco-natural): R$ 2,04 – R$ 8,18
+- [Chumbada Bullet](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-bullet-natural): R$ 0,32 – R$ 2,76
+- [Chumbada Caixão](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-caixao-natural): R$ 5,98 – R$ 18,16
+- [Chumbada Capela](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-capela-natural): R$ 4,76 – R$ 14,46
+- [Chumbada Capela Côncava](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-capela-concava-natural): R$ 5,98 – R$ 14,46
+- [Chumbada Capela Invertida](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-capela-invertida): R$ 2,69 – R$ 14,46
+- [Chumbada Carambola Com Cauda](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-carambola-com-cauda-natural): R$ 5,98 – R$ 14,46
+- [Chumbada Carambola Com Cauda Furada](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-carambola-com-cauda-furada-natural): R$ 5,50 – R$ 11,19
+- [Chumbada Carambola Furada](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-carambola-furada-natural): R$ 0,59 – R$ 11,19
+- [Chumbada Carambola Sem Cauda](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-carambola-sem-cauda-natural): R$ 2,04 – R$ 14,46
+- [Chumbada Carambolão](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-carambolao-natural): R$ 11,89 – R$ 34,48
+- [Chumbada Coifa](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-coifa-natural): R$ 8,67 – R$ 14,46
+- [Chumbada Colher](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-colher-natural): R$ 2,04 – R$ 8,18
+- [Chumbada Cone](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-cone-natural): R$ 4,76 – R$ 18,16
+- [Chumbada Cone Bomba](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-cone-bomba-natural): R$ 5,98 – R$ 14,46
+- [Chumbada Coxinha Sextavada](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-coxinha-sextavada-natural): R$ 4,43 – R$ 12,17
+- [Chumbada de Corricar](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-de-corricar): R$ 40,91 – R$ 55,46
+- [Chumbada de Corricar Furada](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-de-corricar-furada): R$ 21,45 – R$ 36,00
+- [Chumbada Down Shot](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-down-shot-natural): R$ 0,77 – R$ 1,50
+- [Chumbada Downrigger](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-downrigger-natural): R$ 72,96 – R$ 296,46
+- [Chumbada Drop Shot](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-drop-shot): R$ 2,20
+- [Chumbada Estrela](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-estrela-natural): R$ 3,93 – R$ 14,46
+- [Chumbada Foguete](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-foguete): R$ 2,69 – R$ 14,46
+- [Chumbada Garatéia](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-garateia-natural): R$ 10,73 – R$ 19,14
+- [Chumbada Garrafinha](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-garrafinha-natural): R$ 4,76 – R$ 14,46
+- [Chumbada Golfe](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-golfe): R$ 2,69 – R$ 14,46
+- [Chumbada Gota com Cauda](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-gota-com-cauda-natural): R$ 5,98 – R$ 14,46
+- [Chumbada Gota Cônica](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-gota-conica-natural): R$ 2,04 – R$ 11,67
+- [Chumbada Gota Lançamento Limitado](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-gota-lancamento-limitado-natural): R$ 2,04 – R$ 20,88
+- [Chumbada Gota Lançamento Limitado de Competição](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-gota-lancamento-limitado-de-competicao): R$ 6,46 – R$ 8,66
+- [Chumbada Gota Sem Cauda](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-gota-sem-cauda-natural): R$ 2,04 – R$ 14,46
+- [Chumbada Jet Pack](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-jet-pack-natural): R$ 4,76 – R$ 14,46
+- [Chumbada Lança Côncava](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-lanca-concava-natural): R$ 3,93 – R$ 14,46
+- [Chumbada Mega Bat](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-mega-bat-natural): R$ 4,76 – R$ 14,46
+- [Chumbada Missil Dredge Fishing](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-missil-dread-fishing-natural): R$ 360,48
+- [Chumbada Moby Dick](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-moby-dick-natural): R$ 5,98 – R$ 14,46
+- [Chumbada Moeda](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-moeda-natural): R$ 1,53 – R$ 15,37
+- [Chumbada Moskit](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-moskit-natural): R$ 5,50 – R$ 11,19
+- [Chumbada Oliva](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-oliva-natural): R$ 0,11 – R$ 11,19
+- [Chumbada Pargueira Missil](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-pargueira-missil-natural): R$ 11,89 – R$ 368,48
+- [Chumbada Pargueira Speedy](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-pargueira-speedy-natural): R$ 16,20 – R$ 151,46
+- [Chumbada Peixe](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-peixe-natural): R$ 2,04 – R$ 11,67
+- [Chumbada Pertinax](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-pertinax-natural): R$ 4,76 – R$ 14,46
+- [Chumbada Pingo de Seção Quadrada](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-pingo-de-secao-quadrada-natural): R$ 2,04 – R$ 18,16
+- [Chumbada Piramide Chata Com Olhal Duplo](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-piramide-chata-com-olhal-duplo-natural): R$ 2,52 – R$ 12,15
+- [Chumbada Piramide Diamante](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-piramide-diamante): R$ 2,69 – R$ 14,46
+- [Chumbada Piramide X](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-piramide-x-natural): R$ 2,69 – R$ 14,46
+- [Chumbada Pirulito com Olhal de Chumbo](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-pirulito-com-olhal-de-chumbo-natural): R$ 1,56 – R$ 11,19
+- [Chumbada Pirâmide](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-piramide-natural): R$ 2,04 – R$ 18,16
+- [Chumbada Pirâmide com Olhal de Chumbo](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-piramide-com-olhal-de-chumbo-natural): R$ 2,21 – R$ 7,70
+- [Chumbada Pirâmide Côncava](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-piramide-concava-natural): R$ 8,67 – R$ 14,46
+- [Chumbada Pirâmide Dupla](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-piramide-dupla): R$ 2,69 – R$ 14,46
+- [Chumbada Pirâmide Furada](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-piramide-furada-natural): R$ 1,56 – R$ 14,89
+- [Chumbada Pirâmide Rebaixada](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-piramide-rebaixada-natural): R$ 8,67 – R$ 14,46
+- [Chumbada Pião](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-piao-natural): R$ 2,04 – R$ 18,16
+- [Chumbada Poita](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-poita-natural): R$ 1,82 – R$ 6,02
+- [Chumbada Portuguesa](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-portuguesa-natural): R$ 3,93 – R$ 14,46
+- [Chumbada Prego Maciço](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-prego-macico): R$ 1,56
+- [Chumbada Prego Vazado](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-prego-vazado-natural): R$ 1,05 – R$ 2,76
+- [Chumbada Pyramidon](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-pyramidon-natural): R$ 5,98 – R$ 14,46
+- [Chumbada Sabonete](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-sabonete-natural): R$ 2,04 – R$ 10,97
+- [Chumbada Sino](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-sino-natural): R$ 4,76 – R$ 18,16
+- [Chumbada Star Light Sinker](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-star-light-sinker-natural): R$ 11,31 – R$ 17,55
+- [Chumbada Tacape](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-tacape-natural): R$ 5,98 – R$ 14,46
+- [Chumbada Top Shock](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-top-shock-natural): R$ 4,76 – R$ 14,46
+- [Chumbada Torpedao](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-torpedao-natural): R$ 12,85 – R$ 27,91
+- [Chumbada Torpedo](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-torpedo-natural): R$ 3,93 – R$ 14,46
+- [Chumbada Torpedo com Asa](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-torpedo-com-asa-natural): R$ 5,98 – R$ 14,46
+- [Chumbada Torpedo Guiado](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-torpedo-guiado-natural): R$ 2,04 – R$ 14,46
+- [Chumbada Torpedo Long Casting](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-torpedo-long-casting-natural): R$ 3,93 – R$ 14,46
+- [Chumbada Triângulo](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-triangulo-natural): R$ 2,04 – R$ 18,16
+- [Chumbada Triângulo Capela](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-triangulo-capela-natural): R$ 5,98 – R$ 18,16
+- [Chumbada Tronco de Cone](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-tronco-de-cone-natural): R$ 4,76 – R$ 14,46
+- [Chumbada Âncora](https://precodaschumbadas.chumbada.com.br/#/produto/chumbada-ancora-natural): R$ 4,28 – R$ 11,19
+- [Jig de Olho](https://precodaschumbadas.chumbada.com.br/#/produto/jig-de-olho): R$ 4,50 – R$ 6,00
+- [Jig Head AJI](https://precodaschumbadas.chumbada.com.br/#/produto/jighead-aji): R$ 3,89 – R$ 4,10
+- [Kit Ancoragem / Mar Agitado 1 (110g)](https://precodaschumbadas.chumbada.com.br/#/produto/kit-ancoragem-mar-agitado-1-110g): R$ 30,92
+- [Kit Ancoragem / Mar Agitado 2 (130g)](https://precodaschumbadas.chumbada.com.br/#/produto/kit-ancoragem-mar-agitado-2-130g): R$ 44,85
+- [Kit Ancoragem / Mar Agitado 3 (150g)](https://precodaschumbadas.chumbada.com.br/#/produto/kit-ancoragem-mar-agitado-3-150g): R$ 44,37
+- [Kit Chumbada Down Shot](https://precodaschumbadas.chumbada.com.br/#/produto/kit-chumbada-down-shot): R$ 17,94
+- [Kit Chumbada Encartelada Bola Furada](https://precodaschumbadas.chumbada.com.br/#/produto/kit-chumbada-encartelada-bola-furada): R$ 7,60 – R$ 15,50
+- [Kit Chumbada Encartelada Oliva Furada](https://precodaschumbadas.chumbada.com.br/#/produto/kit-chumbada-encartelada-oliva-furada): R$ 7,60 – R$ 15,50
+- [Kit Costão 1 (80g)](https://precodaschumbadas.chumbada.com.br/#/produto/kit-costao-1-80g): R$ 20,52
+- [Kit Costão 2 (100g)](https://precodaschumbadas.chumbada.com.br/#/produto/kit-costao-2-100g): R$ 25,42
+- [Kit Costão 3 (120g)](https://precodaschumbadas.chumbada.com.br/#/produto/kit-costao-3-120g): R$ 25,42
+- [Kit Mar Moderado 1 (110g)](https://precodaschumbadas.chumbada.com.br/#/produto/kit-mar-moderado-1-110g): R$ 31,40
+- [Kit Mar Moderado 2 (130g)](https://precodaschumbadas.chumbada.com.br/#/produto/kit-mar-moderado-2-130g): R$ 44,85
+- [Kit Mar Moderado 3 (150g)](https://precodaschumbadas.chumbada.com.br/#/produto/kit-mar-moderado-3-150g): R$ 44,85
+- [Kit Mini Chumbadas](https://precodaschumbadas.chumbada.com.br/#/produto/kit-mini-chumbadas): R$ 16,70 – R$ 40,70
+- [Kit Pesca de Beira 2 (40g)](https://precodaschumbadas.chumbada.com.br/#/produto/kit-pesca-de-beira-2-40g): R$ 14,93
+- [Kit Pesca de Beira 3 (30g)](https://precodaschumbadas.chumbada.com.br/#/produto/kit-pesca-de-beira-3-30g): R$ 11,70
+- [Kit Pesca de Beira 4 (50g)](https://precodaschumbadas.chumbada.com.br/#/produto/kit-pesca-de-beira-4-50g): R$ 21,15
+- [Kit Praia a Distância 1 (100g)](https://precodaschumbadas.chumbada.com.br/#/produto/kit-praia-distancia-1-100g): R$ 31,40
+- [Kit Praia a Distância 2 (125g)](https://precodaschumbadas.chumbada.com.br/#/produto/kit-praia-distancia-2-125g): R$ 31,40
+- [Kit Praia a Distância 3 (135g)](https://precodaschumbadas.chumbada.com.br/#/produto/kit-praia-distancia-3-135g): R$ 44,85
+- [Lastro para Mergulho 1 Kg](https://precodaschumbadas.chumbada.com.br/#/produto/lastro-para-mergulho-1-kg): R$ 36,00
+- [Mini Chumbada Bananinha](https://precodaschumbadas.chumbada.com.br/#/produto/mini-chumbada-bananinha-kit-com-14-unidades): R$ 0,77 – R$ 1,50
+
+## Como comprar
+
+- **Lojistas e distribuidores (atacado):** a venda direta da fábrica é só para empresas, pela loja B2B https://chumbadas.com.br.
+  1. Faça o cadastro da loja com CNPJ em https://chumbadas.com.br/account/register.
+  2. Depois que o cadastro é aprovado, os preços e o botão de compra aparecem na loja.
+  3. Pedido mínimo de R$ 900,00.
+  - Passo a passo: https://chumbadas.com.br/pages/processo-de-compras
+- **Pescador (consumidor final):** compre os produtos oficiais nos marketplaces:
+  - Mercado Livre: https://lista.mercadolivre.com.br/chumbada-oficial
+  - Shopee: https://shopee.com.br/search?keyword=chumbada%20oficial
+- Os catálogos são vitrines: não têm carrinho nem checkout.
+
+## Contato
+
+- WhatsApp comercial: +55 11 94190-0602 (https://wa.me/5511941900602)
+- E-mail: comercial@chumbada.com.br
+- Site institucional: https://chumbada.com.br
+- Instagram: https://www.instagram.com/chumbada_oficial/
+- YouTube: https://www.youtube.com/@CHUMBADAOFICIAL
+
+_Atualizado em 2026-12-09._
